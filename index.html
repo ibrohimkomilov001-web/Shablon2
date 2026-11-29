@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Statue of Laocoön</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap');
+@import url('fonts/fonts.css');
 
 * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
 
@@ -230,8 +230,8 @@ body {
 <script type="importmap">
 {
   "imports": {
-    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-    "three/examples/jsm/loaders/GLTFLoader.js": "https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js"
+    "three": "./vendor/three/build/three.module.js",
+    "three/examples/jsm/loaders/GLTFLoader.js": "./vendor/three/examples/jsm/loaders/GLTFLoader.js"
   }
 }
 </script>
@@ -283,7 +283,7 @@ body {
 </div>
 
 <div class="slide-image-mask" id="slide-2-img">
-    <img src="https://api.getlayers.ai/storage/v1/object/public/public/assets/laocoon-59f84455c6/1.png" alt="Editorial Concept">
+    <img src="assets/1.png" alt="Editorial Concept">
 </div>
 
 <div class="grid-horizontal-line"></div>
@@ -310,7 +310,7 @@ body {
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 
-const ASSET_BASE_URL = "https://api.getlayers.ai/storage/v1/object/public/public/assets/laocoon-59f84455c6";
+const ASSET_BASE_URL = "./assets";
 
 const canvas = document.querySelector('#webgl');
 let scene, camera, renderer;
